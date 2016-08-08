@@ -11,5 +11,5 @@ Values from earlier configurations are overridden when the key is specified in a
 4. `/opt/orbit/orbit.yaml`
 5. `/etc/orbit/orbit.yaml`
 6. `/etc/opt/orbit/orbit.yaml`
-7. `$USER_HOME/orbit/orbit.yaml` e.g. /Users/joeh/orbit/orbit.yaml
-8. `orbit.configFile` e.g. -Dorbit.configFile=~/Documents/orbit.yaml
+7. `$USER_HOME/orbit/orbit.yaml` e.g. *`/Users/joeh/orbit/orbit.yaml`*
+8. `orbit.configFile` e.g. *`-Dorbit.configFile=~/Documents/orbit.yaml`*
