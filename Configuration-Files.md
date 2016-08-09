@@ -13,3 +13,15 @@ Values from earlier configurations are overridden when the key is specified in a
 6. `/etc/opt/orbit/orbit.yaml`
 7. `$USER_HOME/orbit/orbit.yaml` e.g. *`/Users/joeh/orbit/orbit.yaml`*
 8. `orbit.configFile` e.g. *`-Dorbit.configFile=~/Documents/orbit.yaml`*
+
+#### Intercepting Object Creation
+Orbit allows users to intercept the creation of objects that are managed by HK2 (for instance singletons).
+Developers simply need to specify a yaml property with the full name of the class.
+```yaml
+cloud.orbit.actors.Stage:
+  !!cloud.orbit.actors.Stage
+  {
+    clusterName: orbit-chat-sample,
+    mode: CLIENT
+  }
+```
